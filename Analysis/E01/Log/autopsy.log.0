@@ -1,0 +1,72 @@
+2026-03-14 18:38:49.589 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-03-14 18:38:49.849 org.sleuthkit.autopsy.keywordsearch.Server startLocalSolr
+INFO: New Solr process PID: [3108]
+2026-03-14 18:38:53.662 org.sleuthkit.autopsy.centralrepository.datamodel.RdbmsCentralRepo upgradeSchema
+INFO: Central Repository is up to date
+2026-03-14 18:38:53.919 org.sleuthkit.autopsy.keywordsearch.Server startLocalSolr
+INFO: Starting local Solr SOLR8 server
+2026-03-14 18:38:53.924 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-03-14 18:38:53.925 org.sleuthkit.autopsy.keywordsearch.Server startLocalSolr
+INFO: Local Solr SOLR8 server is already running
+2026-03-14 18:38:53.928 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-03-14 18:38:55.472 org.sleuthkit.autopsy.keywordsearch.Server$Collection <init>
+INFO: Using Solr document queue size = 30
+2026-03-14 18:38:56.361 org.sleuthkit.autopsy.imagegallery.datamodel.DrawableDB setPragmas
+INFO: sqlite-jdbc version 3.42.0.0 loaded in native mode
+2026-03-14 18:38:57.094 org.sleuthkit.autopsy.casemodule.Case openAsCurrentCase
+INFO: Opened E01 (e01_20250916_003601) in C:\Users\User\Desktop\ESOFT ASSIGNMENT\SEM 3\Forensics\Analysis\E01 as the current case
+2026-03-14 18:38:57.095 org.sleuthkit.autopsy.progress.LoggingProgressIndicator progress
+INFO: Retrieving images for case: autopsy.db...
+2026-03-14 18:38:57.096 org.sleuthkit.autopsy.progress.LoggingProgressIndicator progress
+INFO: Opening all filesystems for image: F:...
+2026-03-14 18:38:57.11 org.sleuthkit.autopsy.casemodule.Case$BackgroundOpenFileSystemsTask run
+WARNING: Error while opening file systems in background
+org.sleuthkit.datamodel.TskCoreException: Error opening image file (raw_open: file "\\.\F:" - file not found)
+	org.sleuthkit.datamodel.SleuthkitJNI.openImgNat(Native Method)
+	org.sleuthkit.datamodel.SleuthkitJNI.openImage(SleuthkitJNI.java:894)
+	org.sleuthkit.datamodel.SleuthkitJNI.openImage(SleuthkitJNI.java:837)
+	org.sleuthkit.datamodel.Image.getImageHandle(Image.java:128)
+	org.sleuthkit.datamodel.FileSystem.getFileSystemHandle(FileSystem.java:113)
+	org.sleuthkit.datamodel.FileSystem.read(FileSystem.java:72)
+	org.sleuthkit.autopsy.casemodule.Case$BackgroundOpenFileSystemsTask.openFileSystems(Case.java:2414)
+	org.sleuthkit.autopsy.casemodule.Case$BackgroundOpenFileSystemsTask.run(Case.java:2439)
+	java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+	java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+	java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+	java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+	java.base/java.lang.Thread.run(Thread.java:833)
+2026-03-14 18:39:02.091 org.sleuthkit.autopsy.casemodule.Case$1 run
+SEVERE: User proceeding with missing image files
+2026-03-14 18:39:02.401 org.sleuthkit.autopsy.corecomponents.DataContentViewerHex <init>
+INFO: Created HexView instance: org.sleuthkit.autopsy.corecomponents.DataContentViewerHex[,0,0,0x0,invalid,layout=javax.swing.GroupLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=java.awt.Dimension[width=100,height=58]]
+2026-03-14 18:39:03.618 org.sleuthkit.autopsy.contentviewers.MediaFileViewer <init>
+INFO: Created MediaView instance: org.sleuthkit.autopsy.contentviewers.MediaFileViewer[,0,0,0x0,invalid,layout=java.awt.CardLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-03-14 18:39:05.449 org.sleuthkit.autopsy.contentviewers.FileViewer <init>
+INFO: Created ApplicationContentViewer instance: org.sleuthkit.autopsy.contentviewers.FileViewer[,0,0,0x0,invalid,layout=javax.swing.OverlayLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-03-14 18:39:05.967 org.sleuthkit.autopsy.corecomponents.DataContentTopComponent <init>
+INFO: Created DataContentTopComponent instance: org.sleuthkit.autopsy.corecomponents.DataContentTopComponent[Data Content,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=256,maximumSize=,minimumSize=,preferredSize=]
+2026-03-14 18:39:06.74 org.sleuthkit.autopsy.keywordsearch.Server stopLocalSolr
+INFO: Stopping Solr 8 server
+2026-03-14 18:39:06.741 org.sleuthkit.autopsy.keywordsearch.Server runLocalSolr8ControlCommand
+INFO: Setting Solr 8 directory: C:\Program Files\Autopsy-4.21.0\autopsy\solr
+2026-03-14 18:39:06.741 org.sleuthkit.autopsy.keywordsearch.Server runLocalSolr8ControlCommand
+INFO: Running Solr 8 command: [C:\Program Files\Autopsy-4.21.0\autopsy\solr\bin\autopsy-solr.cmd, stop, -k, jjk#09s, -p, 23232] from C:\Program Files\Autopsy-4.21.0\autopsy\solr
+2026-03-14 18:39:06.753 org.sleuthkit.autopsy.keywordsearch.Server runLocalSolr8ControlCommand
+INFO: Finished running Solr 8 command
+2026-03-14 18:39:06.753 org.sleuthkit.autopsy.keywordsearch.Server stopLocalSolr
+INFO: Waiting for Solr server to stop
+2026-03-14 18:39:08.337 org.sleuthkit.autopsy.keywordsearch.Server stopLocalSolr
+INFO: Finished stopping Solr server
+2026-03-14 18:39:08.338 org.sleuthkit.autopsy.core.Installer <init>
+INFO: core installer created
+2026-03-14 18:39:08.35 org.sleuthkit.autopsy.casemodule.Case closeCurrentCase
+INFO: Closing current case E01 (e01_20250916_003601) in C:\Users\User\Desktop\ESOFT ASSIGNMENT\SEM 3\Forensics\Analysis\E01
+2026-03-14 18:39:10.358 org.sleuthkit.autopsy.imagegallery.ImageGalleryController shutDown
+INFO: Shutting down image gallery controller for case E01 (e01_20250916_003601)
+2026-03-14 18:39:10.36 org.sleuthkit.autopsy.imagegallery.datamodel.DrawableDB close
+INFO: Closing the drawable.db
+2026-03-14 18:39:10.36 org.sleuthkit.autopsy.imagegallery.ImageGalleryController shutDown
+INFO: Completed shut down of image gallery controller for case E01 (e01_20250916_003601)
